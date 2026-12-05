@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>nonet4 — hub</title>
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --surface: #141414;
+    --surface-hover: #1c1c1c;
+    --border: #252525;
+    --border-hover: #3a3a3a;
+    --text: #f2f2f2;
+    --muted: #8a8a8a;
+    --accent: #10b981;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+  }
+  main {
+    width: 100%;
+    max-width: 640px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  header h1 .dot { color: var(--accent); }
+  header p {
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  @media (min-width: 560px) {
+    .grid { grid-template-columns: 1fr 1fr; }
+  }
+  a.card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--text);
+    text-decoration: none;
+    transition: background 120ms ease, border-color 120ms ease, transform 120ms ease;
+  }
+  a.card:hover, a.card:focus-visible {
+    background: var(--surface-hover);
+    border-color: var(--border-hover);
+    transform: translateY(-1px);
+    outline: none;
+  }
+  a.card:active { transform: translateY(0); }
+  .icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1e1e1e;
+    border-radius: 10px;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .meta { min-width: 0; }
+  .title {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .desc {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 2px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  footer {
+    margin-top: 40px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  footer code {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>nonet4<span class="dot">.</span></h1>
+    <p>Servicios internos</p>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="https://orden.nonet4.com" rel="noopener">
+      <div class="icon">🛒</div>
+      <div class="meta">
+        <div class="title">Orden querido</div>
+        <div class="desc">Compras, gastos, viajes</div>
+      </div>
+    </a>
+
+    <a class="card" href="https://tennisai.nonet4.com" rel="noopener">
+      <div class="icon">🎾</div>
+      <div class="meta">
+        <div class="title">Moneyball</div>
+        <div class="desc">Tenis · partidos · ranking</div>
+      </div>
+    </a>
+
+    <a class="card" href="https://podcasts.nonet4.com" rel="noopener">
+      <div class="icon">🎙️</div>
+      <div class="meta">
+        <div class="title">Podcasts</div>
+        <div class="desc">Transcripciones · radar económico</div>
+      </div>
+    </a>
+
+    <a class="card" href="https://n8n.nonet4.com" rel="noopener">
+      <div class="icon">⚙️</div>
+      <div class="meta">
+        <div class="title">n8n</div>
+        <div class="desc">Workflows y automatizaciones</div>
+      </div>
+    </a>
+
+    <a class="card" href="https://inversiones.nonet4.com" rel="noopener">
+      <div class="icon">📈</div>
+      <div class="meta">
+        <div class="title">Inversiones</div>
+        <div class="desc">Portfolio personal · plan Servilleta</div>
+      </div>
+    </a>
+
+    <a class="card" href="https://top-random.vercel.app" rel="noopener">
+      <div class="icon">🎲</div>
+      <div class="meta">
+        <div class="title">Top random</div>
+        <div class="desc">Duelos absurdos · ranking ELO</div>
+      </div>
+    </a>
+
+    <a class="card" href="https://race.nonet4.com" rel="noopener">
+      <div class="icon">⚽</div>
+      <div class="meta">
+        <div class="title">Race to 1000</div>
+        <div class="desc">Messi vs Cristiano · goles de carrera</div>
+      </div>
+    </a>
+  </div>
+
+  <footer>
+    corriendo en <code>nonosmpc</code>
+  </footer>
+</main>
+</body>
+</html>
